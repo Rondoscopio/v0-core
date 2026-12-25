@@ -1,6 +1,7 @@
 # v0-core
 
 Núcleo da plataforma, organizado como um monólito modular voltado à transparência pública, à fiscalização cidadã, à preservação da memória documental e à produção de conhecimento de interesse coletivo.
+
 Tem por objetivo integrar a coleta, o monitoramento, a catalogação, o processamento, a preservação e a análise de informações provenientes de fontes públicas, incluindo documentos, textos, áudios, vídeos, fotografias e dados estruturados.
 
 Contempla o acompanhamento de agentes públicos, instituições, organizações, empresas, contratos e acontecimentos, permitindo a construção de registros históricos, o cruzamento de informações, a análise temporal, o mapeamento de relações, a identificação de anomalias e possíveis conflitos de interesses, bem como a produção de relatórios fundamentados em evidências verificáveis.
